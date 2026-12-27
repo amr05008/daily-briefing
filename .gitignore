@@ -13,3 +13,7 @@
 # Python build artifacts
 __pycache__/
 *.py[cod]
+
+# Session logs are retired
+.claude/sessions/
+.claude/decisions/
